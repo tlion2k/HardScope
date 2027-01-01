@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 202612020158,
-  "generated": "2026-12-02T01:58:55.720Z",
+  "version": 202701011449,
+  "generated": "2027-01-01T14:49:18.431Z",
   "minApp": "1.7.0",
   "files": {
     "gpus.json": {
@@ -17,12 +17,12 @@
       "bytes": 4483
     },
     "generated/gpus-extra.json": {
-      "sha256": "6b0f8e3b95b792c888024b292bdc57313f5b3f0519935793c784b572a50f66dd",
+      "sha256": "541c5a5e5895cf6aab21bdfbdc65eaeee14251f49cc126f252402b4f25612cf3",
       "bytes": 185894
     },
     "generated/cpus-blender.json": {
-      "sha256": "d55454d7ef2cf65b4a18ce7c0895481d9d97562aba811fa4883de7fe30b43df4",
-      "bytes": 96137
+      "sha256": "50889cdd3448a75e02ace3b204281cd80960285d7758b966697723492bc900b5",
+      "bytes": 96319
     }
   }
 }
